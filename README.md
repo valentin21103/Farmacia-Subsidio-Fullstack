@@ -40,7 +40,9 @@ El sistema permite a los usuarios consultar un catálogo, solicitar subsidios y 
 
 ## 📸 Capturas de Pantalla
 
-<img width="1131" height="809" alt="image" src="https://github.com/user-attachments/assets/b01ecfec-d04f-4bbc-ace2-6607fae006c5" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/b01ecfec-d04f-4bbc-ace2-6607fae006c5" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/91bd8685-e868-4601-aa66-25940d295ad1" />
+
 
 
 
