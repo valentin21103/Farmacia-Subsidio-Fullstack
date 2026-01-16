@@ -40,7 +40,9 @@ El sistema permite a los usuarios consultar un catálogo, solicitar subsidios y 
 
 ## 📸 Capturas de Pantalla
 
-*(Aquí puedes subir las imágenes que me mostraste: el Dashboard, el Modal del Ticket con QR, y el Login)*
+<img width="1131" height="809" alt="image" src="https://github.com/user-attachments/assets/b01ecfec-d04f-4bbc-ace2-6607fae006c5" />
+
+
 
 ## 💿 Instalación y Ejecución
 
